@@ -67,7 +67,7 @@ plt.legend(['Regression Line','Data points'])
 
 
 # Output 
-<img width="747" height="425" alt="image" src="https://github.com/user-attachments/assets/750b0a68-22f3-4067-a2de-f212567b294a" />
+<img width="1042" height="771" alt="image" src="https://github.com/user-attachments/assets/4bc0feb9-5ea1-4475-9561-cb92cfd04ee6" />
 
 
 
