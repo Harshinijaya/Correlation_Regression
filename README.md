@@ -68,5 +68,8 @@ plt.legend(['Regression Line','Data points'])
 
 # Output 
 <img width="747" height="425" alt="image" src="https://github.com/user-attachments/assets/750b0a68-22f3-4067-a2de-f212567b294a" />
+
+
+
 # Result
 The Correlation and regression for data analysis of objects from feeder using probability distribution are calculated.
